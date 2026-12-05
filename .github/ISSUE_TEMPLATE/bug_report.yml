@@ -1,0 +1,54 @@
+name: Bug report
+description: Something went wrong (a wrong fill, a crash, a form it should fill).
+labels: [bug, needs-triage]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Issues are public. Never paste your resume, email, phone, ID numbers or other personal details.**
+        Security problems: email us privately instead (see SECURITY.md).
+  - type: textarea
+    id: report
+    attributes:
+      label: The report from "Report a problem"
+      description: In ApplyTick, press "Report a problem" on the page where it went wrong, then paste here. It contains no answers or personal details.
+      render: json
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+      placeholder: "The 'Notice period' list got '90 days'; I saved '30 days'."
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: "1. Open the job (the link to the PUBLIC job page is fine) 2. Press Fill 3. …"
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: ApplyTick version
+      description: Shown in the report ("applyAgent" line) or on chrome://extensions.
+    validations:
+      required: true
+  - type: dropdown
+    id: browser
+    attributes:
+      label: Browser
+      options: [Chrome, Microsoft Edge, Brave, Other]
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you send
+      options:
+        - label: I removed every personal detail (name, email, phone, resume, IDs) from this issue.
+          required: true
+        - label: I searched the open issues and this is not already reported.
+          required: true
