@@ -1,0 +1,37 @@
+name: Tester checklist report
+description: For people testing ApplyTick with the checklist (applytick.applytick.workers.dev/test).
+title: "[Test report] "
+labels: [tester-report, needs-triage]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for testing! **Issues are public. Never paste your resume, email, phone, ID numbers or other personal details.**
+        Use a first name or a nickname only.
+  - type: textarea
+    id: report
+    attributes:
+      label: Your report from the checklist
+      description: On the checklist page, press "Copy report" at the top and paste it here. It lists your problems, what you did and what is left.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else? (optional)
+      description: Drag screenshots here. Blur any personal details first.
+  - type: dropdown
+    id: browser
+    attributes:
+      label: Browser
+      options: [Chrome, Microsoft Edge, Firefox, Brave, Other]
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you send
+      options:
+        - label: There are no personal details (email, phone, resume, IDs) in this report or the screenshots.
+          required: true

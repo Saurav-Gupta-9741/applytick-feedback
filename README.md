@@ -10,6 +10,10 @@ what went wrong or what you would like. (The code itself is not public.)
 2. Click **New issue → Bug report** here and paste it. Add what you expected and what happened instead.
 3. **Never post personal details** (your resume, email, phone, ID numbers) in an issue: issues are public.
 
+## Testing with the checklist
+Helping us test? Work through the checklist at https://applytick.applytick.workers.dev/test, press **Copy report**, then
+click **New issue → Tester checklist report** here and paste it. One issue per tester per round is enough.
+
 **Security problem?** Do not open an issue. Report it privately (see [SECURITY.md](SECURITY.md)).
 
 ## Launch-month bug rewards
