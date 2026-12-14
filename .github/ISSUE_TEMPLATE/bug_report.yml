@@ -10,11 +10,11 @@ body:
   - type: textarea
     id: report
     attributes:
-      label: The report from "Report a problem"
-      description: In ApplyTick, press "Report a problem" on the page where it went wrong, then paste here. It contains no answers or personal details.
+      label: The report from "Report a problem" (if you can)
+      description: In ApplyTick, press "Report a problem" at the bottom of the panel on the page where it went wrong, then paste here. It contains no answers or personal details. If you can't find it, leave this empty and describe the problem below.
       render: json
     validations:
-      required: true
+      required: false
   - type: textarea
     id: what
     attributes:
