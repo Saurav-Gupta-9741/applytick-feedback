@@ -17,7 +17,7 @@ click **New issue → Tester checklist report** here and paste it. One issue per
 **Security problem?** Do not open an issue. Report it privately (see [SECURITY.md](SECURITY.md)).
 
 ## Launch-month bug rewards
-During the launch month, the **first** person to report a **real, reproducible** bug gets free Pro time:
+During the free period (until 6 March 2027), the **first** person to report a **real, reproducible** bug gets free Pro time:
 
 | Bug | Reward |
 |---|---|
@@ -34,4 +34,4 @@ Rules, so it stays fair:
   address in an issue.
 - We never reward reviews or ratings in the Chrome Web Store (that is against its rules). Please only review us if
   you want to, honestly.
-- The program ends on the last day of the launch month. Our decision on what counts is final.
+- The program ends on the last day of the free period (6 March 2027). Our decision on what counts is final.

@@ -9,7 +9,7 @@ Examples: getting Pro without paying, reading another user's licence, making App
 site the user did not allow, running code from a web page inside the extension, anything about payments.
 
 We reply within 2 working days, fix confirmed problems as fast as we can, and credit you if you want. A confirmed
-vulnerability reported this way during the launch month earns 3 months of Pro (the most free Pro anyone can get).
+vulnerability reported this way during the free period earns 3 months of Pro (the most free Pro anyone can get).
 
 Please do not test against other people's accounts, do not run automated attacks against the licence server, and
 give us reasonable time to fix before telling anyone.
